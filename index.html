@@ -1,65 +1,231 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bienvenue sur Korben</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-        header {
-            background-color: #007bff;
-            color: #ffffff;
-            padding: 20px;
-            text-align: center;
-        }
-        main {
-            padding: 20px;
-        }
-        article {
-            background-color: #ffffff;
-            margin-bottom: 20px;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        h2 {
-            color: #007bff;
-        }
-        footer {
-            background-color: #333;
-            color: #ffffff;
-            text-align: center;
-            padding: 20px;
-        }
-        a {
-            color: #ffdd00;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Korben (Manuel Dorne) — Projets open source &amp; Korben.info</title>
+  <meta name="description" content="Manuel Dorne, alias Korben. Créateur du média tech indépendant Korben.info depuis 2004 : cybersécurité, IA, Linux, vie privée, hardware DIY et robotique.">
+  <link rel="canonical" href="https://korben00.github.io/">
+  <link rel="me" href="https://korben.info/">
+  <link rel="me" href="https://github.com/Korben00">
+  <link rel="me" href="https://mastodon.social/@Korben">
+  <link rel="me" href="https://bsky.app/profile/korben.info">
+  <link rel="me" href="https://www.youtube.com/@korben/">
+  <link rel="me" href="https://www.linkedin.com/in/korben/">
+  <link rel="me" href="https://about.me/korben/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://korben00.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://korben.info/#korben",
+      "name": "Korben",
+      "alternateName": "Manuel Dorne",
+      "url": "https://korben.info/authors/korben/",
+      "sameAs": [
+        "https://korben.info/",
+        "https://github.com/Korben00",
+        "https://www.youtube.com/@korben/",
+        "https://mastodon.social/@Korben",
+        "https://bsky.app/profile/korben.info",
+        "https://www.linkedin.com/in/korben/",
+        "https://about.me/korben/"
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    header {
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    h2 {
+      margin: 32px 0 14px;
+      font-size: 1.25rem;
+      letter-spacing: -0.01em;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .card strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    ul.links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
+  <div class="wrap">
     <header>
-        <h1>Korben</h1>
+      <h1>Korben — Manuel Dorne</h1>
+      <p class="lead">
+        Créateur du média tech indépendant <a href="https://korben.info/">Korben.info</a> (depuis 2004).
+        Veille, outils open source, sécurité informatique, IA, bidouille et hardware.
+      </p>
     </header>
+
     <main>
-        <article>
-            <h2>Comment sécuriser votre réseau domestique en 5 étapes</h2>
-            <p>La sécurité de votre réseau domestique est cruciale. Découvrez comment la renforcer facilement.</p>
-        </article>
-        <article>
-            <h2>Les meilleures astuces pour optimiser Windows 10</h2>
-            <p>Optimisez les performances de votre PC avec ces astuces simples pour Windows 10.</p>
-        </article>
-        <article>
-            <h2>Introduction à la programmation en Rust</h2>
-            <p>Plongez dans le monde de Rust, un langage de programmation conçu pour la sécurité et la performance.</p>
-        </article>
+      <section aria-labelledby="rubriques">
+        <h2 id="rubriques">Grandes rubriques sur Korben.info</h2>
+        <ul class="grid">
+          <li class="card">
+            <strong><a href="https://korben.info/categories/cybersecurite/">Cybersécurité</a></strong>
+            <p>Failles, défense, durcissement système, rétro-ingénierie et outils pratiques.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://korben.info/categories/intelligence-artificielle/">Intelligence Artificielle</a></strong>
+            <p>Modèles locaux, agents, outils ouverts et usages concrets au quotidien.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://korben.info/categories/linux-open-source/">Linux &amp; Open Source</a></strong>
+            <p>Logiciels libres, auto-hébergement et alternatives aux services propriétaires.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://korben.info/categories/vie-privee-anonymat/">Vie Privée &amp; Anonymat</a></strong>
+            <p>Chiffrement, DNS, protection des données et hygiène numérique.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://korben.info/categories/hardware-diy/">Hardware &amp; DIY</a></strong>
+            <p>Raspberry Pi, électronique, impression 3D et projets matériels.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://korben.info/categories/robots-drones-vehicules/robots-robotique/">Robots &amp; Robotique</a></strong>
+            <p>Tests, démos, robotique domestique et projets open source à monter chez soi.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="projets">
+        <h2 id="projets">Projets open source sur GitHub</h2>
+        <ul class="grid">
+          <li class="card">
+            <strong><a href="https://github.com/Korben00/no-gdid">no-gdid</a></strong>
+            <p>Lire, comprendre et couper l’identifiant matériel Windows GDID.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://github.com/Korben00/LocalSite">LocalSite</a></strong>
+            <p>Génération et gestion de sites statiques en local.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://github.com/Korben00/ableton-producer-skills">ableton-producer-skills</a></strong>
+            <p>Boîte à outils Claude Code pour la production musicale dans Ableton Live.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://github.com/Korben00/cloudflare-live-readers">cloudflare-live-readers</a></strong>
+            <p>Compteur de lecteurs en temps réel sans cookies via Cloudflare Edge.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://github.com/Korben00/korben-dns">korben-dns</a></strong>
+            <p>Résolveur DNS récursif personnel pour macOS, Windows et Linux.</p>
+          </li>
+          <li class="card">
+            <strong><a href="https://korben.info/logiciels-korben/">Catalogue Korben Logiciels</a></strong>
+            <p>L’ensemble des logiciels, extensions et utilitaires publiés par Korben.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="profils">
+        <h2 id="profils">Pages et profils officiels</h2>
+        <ul class="links">
+          <li><a href="https://korben.info/">Korben.info</a></li>
+          <li><a href="https://korben.info/authors/korben/">À propos de Korben</a></li>
+          <li><a href="https://korben.info/faq-korben/">FAQ</a></li>
+          <li><a href="https://korben.info/presse/">Presse</a></li>
+          <li><a href="https://github.com/Korben00">GitHub</a></li>
+          <li><a href="https://www.youtube.com/@korben/">YouTube</a></li>
+          <li><a href="https://mastodon.social/@Korben">Mastodon</a></li>
+          <li><a href="https://bsky.app/profile/korben.info">Bluesky</a></li>
+          <li><a href="https://www.linkedin.com/in/korben/">LinkedIn</a></li>
+          <li><a href="https://about.me/korben/">about.me</a></li>
+        </ul>
+      </section>
     </main>
+
     <footer>
-        <p>Suivez-moi sur <a href="https://twitter.com/korben">Twitter @korben</a> et sur <a href="https://tiktok.com/@korbeninfo">TikTok @korbeninfo</a></p>
+      Manuel Dorne (Korben) — <a href="https://korben.info/">korben.info</a>
     </footer>
+  </div>
 </body>
 </html>
